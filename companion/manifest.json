@@ -1,0 +1,26 @@
+{
+	"id": "companion-module-ui-widgets",
+	"name": "UI Widgets",
+	"shortname": "ui-widgets",
+	"description": "Provides UI graphics and widget presets for Companion modules",
+	"version": "0.1.0",
+	"license": "MIT",
+	"repository": "git+https://github.com/bitfocus/companion-module-ui-widgets.git",
+	"bugs": "https://github.com/bitfocus/companion-module-ui-widgets/issues",
+	"maintainers": [
+		{
+			"name": "Developer",
+			"email": "developer@example.com"
+		}
+	],
+	"runtime": {
+		"type": "node18",
+		"api": "nodejs-ipc",
+		"apiVersion": "1.12.1",
+		"entrypoint": "../dist/main.js"
+	},
+	"legacyIds": [],
+	"manufacturer": "Generic",
+	"products": ["UI Widgets"],
+	"keywords": ["ui", "graphics", "widgets", "presets"]
+}
